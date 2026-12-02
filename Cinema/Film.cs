@@ -65,5 +65,28 @@ namespace Cinema
             return titlu + " (" + gen + ") - " + durata +
                    " min - " + pretBilet + " lei";
         }
+
+        public string Descriere()
+        {
+            string text = "Titlu: " + titlu + " \n "; 
+            text = text + "Regizor: " + regizor + "\n";
+            text = text + "Durata: " + durata + "\n";
+            text = text + "Pret bilet: " + pretBilet + "lei \n";
+            text= text +"Locuri libere: "+locuriLibere + "\n";
+            text= text +"Incasare posibila: "+ IncasarePosibila() + " lei \n";
+
+            if (in3D == true)
+            {
+                text ="\n" + text + "In 3D: da";
+            }
+            else
+            {
+                text = "\n"+text + "In 3D: nu";
+            }
+            return text;
+        }
+
+
+
     }
 }
